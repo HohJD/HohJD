@@ -1,6 +1,4 @@
-![Hoh JD · Software and design](./landscape.svg)
-
-I build tools for learning and make small worlds for the browser. I also write [practical guides to AI tools](https://www.hohjd.com/).
+![A pale sun above the hills](./dusk.svg)
 
 ## Selected projects
 
@@ -11,6 +9,4 @@ I build tools for learning and make small worlds for the browser. I also write [
 | [Canvas Bridge](https://github.com/HohJD/canvas-bridge) | Ask Claude which assignments are due or pull up feedback from Canvas through one MCP connector. |
 | [Content Ideas](https://github.com/HohJD/content-ideas-skill) | Start with a topic, study examples from real posts and turn the research into video ideas. |
 
-## After hours
-
-[**Mori**](https://github.com/HohJD/mori) is a little pixel companion for a quiet desk. [**Party Games**](https://github.com/HohJD/word-wolf) is for the opposite situation, when eight people are passing one phone around the table.
+[Mori](https://github.com/HohJD/mori) for a quiet desk · [Party Games](https://github.com/HohJD/word-wolf) for a full table · [Notes and guides](https://www.hohjd.com/)
