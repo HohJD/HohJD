@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./dusk.png">
-  <img src="./dusk.gif" alt="A train crosses a lake beneath a full moon in the mountains." width="1200">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./coding.png">
+  <img src="./coding.gif" alt="An orange cat wearing headphones types at a computer above the city at night." width="1200">
 </picture>
 
 ## Selected projects
