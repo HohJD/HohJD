@@ -1,4 +1,7 @@
-![A pale sun above the hills](./dusk.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./dusk.png">
+  <img src="./dusk.gif" alt="A train crosses a lake beneath a full moon in the mountains." width="1200">
+</picture>
 
 ## Selected projects
 
