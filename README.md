@@ -5,11 +5,11 @@
 
 ## Selected projects
 
-| Project | Inside |
+| Focus | Project |
 | --- | --- |
-| [Oxford Walk](https://github.com/HohJD/oxford-student-walk) | A walk around the Radcliffe Camera with Three.js and Web Audio. |
-| [Case Vault](https://github.com/HohJD/case-vault-ui) | Consulting cases and timed maths drills with progress saved locally. |
-| [Canvas Bridge](https://github.com/HohJD/canvas-bridge) | An MCP connector for checking Canvas deadlines and feedback in Claude. |
-| [Content Ideas](https://github.com/HohJD/content-ideas-skill) | A research tool that turns a topic and example posts into video ideas. |
+| AI | [AI Agent Judge](https://github.com/HohJD/ai-agent-judge) scores hackathon entries against a configurable rubric. |
+| Content creation | [Content Ideas](https://github.com/HohJD/content-ideas-skill) turns a topic or reference clip into video ideas. |
+| Education | [Canvas Bridge](https://github.com/HohJD/canvas-bridge) brings course deadlines and feedback into Claude. |
+| Finance | [Attribution Engine](https://github.com/HohJD/attribution-engine-dashboard) explores what drives earnings growth using simulated companies. |
 
-[Mori](https://github.com/HohJD/mori) for a quiet desk · [Party Games](https://github.com/HohJD/word-wolf) for a full table · [Notes and guides](https://www.hohjd.com/)
+[Notes and guides](https://www.hohjd.com/) · [All repositories](https://github.com/HohJD?tab=repositories)
