@@ -2,11 +2,11 @@
 
 ## Selected projects
 
-| Project | What you can do |
+| Project | Inside |
 | --- | --- |
-| [A walk between lectures](https://github.com/HohJD/oxford-student-walk) | Walk through a stylised Oxford, from the cobbles up to the Radcliffe Camera. The buildings are drawn in Three.js and the city sounds are synthesised in the browser. |
-| [Case Vault](https://github.com/HohJD/case-vault-ui) | Work through a consulting case, try a timed mental maths round and revisit the questions you missed. Progress stays in your browser. |
-| [Canvas Bridge](https://github.com/HohJD/canvas-bridge) | Ask Claude which assignments are due or pull up feedback from Canvas through one MCP connector. |
-| [Content Ideas](https://github.com/HohJD/content-ideas-skill) | Start with a topic, study examples from real posts and turn the research into video ideas. |
+| [Oxford Walk](https://github.com/HohJD/oxford-student-walk) | A walk around the Radcliffe Camera with Three.js and Web Audio. |
+| [Case Vault](https://github.com/HohJD/case-vault-ui) | Consulting cases and timed maths drills with progress saved locally. |
+| [Canvas Bridge](https://github.com/HohJD/canvas-bridge) | An MCP connector for checking Canvas deadlines and feedback in Claude. |
+| [Content Ideas](https://github.com/HohJD/content-ideas-skill) | A research tool that turns a topic and example posts into video ideas. |
 
 [Mori](https://github.com/HohJD/mori) for a quiet desk · [Party Games](https://github.com/HohJD/word-wolf) for a full table · [Notes and guides](https://www.hohjd.com/)
